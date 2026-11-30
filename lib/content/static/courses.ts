@@ -312,7 +312,8 @@ export const courses: Course[] = [
     title: "Data Mining",
     term: "Fall 2026",
     year: 4,
-    summary: "In progress — group project, not yet published.",
-    repo_url: null,
+    summary:
+      "Group project: cross-domain recommendation (Movies to Books) on Amazon review data, comparing shared, cluster-based and user-specific embedding mappings as the number of overlap users shrinks.",
+    repo_url: "https://github.com/sahil-sanghvi/SENG474-Cross-Domain-Recommendation-System",
   },
 ];
